@@ -341,8 +341,8 @@ alt="Cat face" width="40" height="40" />   </h2>
 <!-- Footer -->
 
 ```bash
-> MasterX- Global AI Mentor launching... ███████░░░░░ 72%
-> Alpha launching... ███░░░░░ 30%
+> PRM B4 Flagship -Parametric Retrieval Memory (PRM)  |  Independent AI/ML Research.. ███████░░░░░ 72%
+> Cogni launching... ██████90%
 
 
 
